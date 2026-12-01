@@ -2,12 +2,25 @@
 
 My Solutions for the Advent Of Code arranged yearwise in all possible languages.
 
-Total Stars Collected: 109 ⭐
+Total Stars Collected: 111 ⭐
+
+### 2026 (⭐ 2)
+
+- Languages: Python
+- [Source Code](2026/)
+
+#### Performance Statistics
+
+| Day | Part 1   |   Part 2 | Stats |
+| --- | -------- | -------: | ----: |
+| 1   | 10:06:14 | 10:07:10 |  ⭐⭐ |
+
+\* 1 -> Started late on day 1, although solved in 4-5 minutes
 
 ### 2025 (⭐ 24)
 
-- 🔨 Languages: Python
-- 📁 [Source Code](2025/)
+- Languages: Python
+- [Source Code](2025/)
 
 #### Performance Statistics
 
@@ -31,8 +44,8 @@ Total Stars Collected: 109 ⭐
 
 ### 2024 (⭐ 50)
 
-- 🔨 Languages: Python, C++, Rust
-- 📁 [Source Code](2024/)
+- Languages: Python, C++, Rust
+- [Source Code](2024/)
 
 #### Performance Statistics
 
@@ -70,9 +83,8 @@ Total Stars Collected: 109 ⭐
 
 ### 2023 (⭐ 18)
 
-🔨 Languages: Python, C++
-
-📁 [Source Code](2023/)
+- Languages: Python, C++
+- [Source Code](2023/)
 
 #### Performance Statistics
 
@@ -94,9 +106,8 @@ Total Stars Collected: 109 ⭐
 
 ### 2022 (⭐ 17)
 
-🔨 Languages: Python
-
-📁 [Source Code](2022/)
+- Languages: Python
+- [Source Code](2022/)
 
 #### Performance Statistics
 
