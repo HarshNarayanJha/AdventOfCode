@@ -9,7 +9,10 @@ This year I will do all questions first in python, then c++, finally rust for su
 <summary>C++</summary>
 
 ```fish
-
+day 1: ./bin/day01 (693 runs)
+                mean     ±       σ          min     …     max
+  Wall Time      3.9 ms  ±     0.3 ms       3.3 ms  …     5.1 ms
+  Memory         4.1 MiB ±     0.1 MiB      3.7 MiB …     4.3 MiB
 ```
 
 </details>
@@ -19,10 +22,15 @@ This year I will do all questions first in python, then c++, finally rust for su
 <summary>Python</summary>
 
 ```fish
-Benchmark 1: uv run 2026/python/day01.py (76 runs)
+day 1: uv run 2026/python/day01.py (76 runs)
                 mean     ±       σ          min     …     max
   Wall Time     34.8 ms  ±     3.4 ms      28.0 ms  …    44.0 ms
   Memory        39.6 MiB ±     0.9 MiB     36.1 MiB …    40.7 MiB
+
+day 2: uv run 2026/python/day02.py (65 runs)
+                mean     ±       σ          min     …     max
+  Wall Time     42.3 ms  ±     1.4 ms      38.7 ms  …    45.9 ms
+  Memory        40.2 MiB ±     0.3 MiB     39.5 MiB …    40.9 MiB
 ```
 
 </details>
