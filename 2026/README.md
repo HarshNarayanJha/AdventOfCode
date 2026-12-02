@@ -13,6 +13,11 @@ day 1: ./bin/day01 (693 runs)
                 mean     ±       σ          min     …     max
   Wall Time      3.9 ms  ±     0.3 ms       3.3 ms  …     5.1 ms
   Memory         4.1 MiB ±     0.1 MiB      3.7 MiB …     4.3 MiB
+
+day 2: ./bin/day02 (1397 runs)
+                mean     ±       σ          min     …     max
+  Wall Time      1.3 ms  ±     0.2 ms       1.0 ms  …     2.2 ms
+  Memory         4.1 MiB ±     0.1 MiB      3.8 MiB …     4.2 MiB
 ```
 
 </details>
