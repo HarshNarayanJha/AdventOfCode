@@ -1,27 +1,13 @@
-from math import ceil, cos, floor, pi, radians, sin
-from pprint import pprint
-
-
 def part1() -> int:
     with open("2026/data/input03.txt", "r") as fp:
         grid = fp.read().strip().splitlines()
 
-    # pprint(grid)
-
-    sqs = set()
-    seen = set()
+    total = 0
 
     for i in range(len(grid)):
         for j in range(len(grid[0])):
             if grid[i][j] == ".":
                 continue
-
-            # starting point (maybe)
-            if (i, j) in seen:
-                continue
-
-            seen.add((i, j))
-            # print(i, j)
 
             idx = j
             # try to form a square (this top left)
@@ -40,9 +26,9 @@ def part1() -> int:
                 if grid[i + dist][j] != "#":
                     continue
 
-                sqs.add(((i, j), (i, j + dist), (i + dist, j + dist), (i + dist, j)))
+                total += 1
 
-    return len(sqs)
+    return total
 
 
 # def get_rotated_grids(grid: list[str]) -> list[list[str]]:
@@ -77,30 +63,12 @@ def part2() -> int:
     with open("2026/data/input03.txt", "r") as fp:
         grid = fp.read().strip().splitlines()
 
-    # pprint(grid)
-
-    # all_grids = get_rotated_grids(grid)
-
-    # print("\n".join(grid))
-    # print()
-    # return 0
-    # for x in ["\n".join(x) for x in all_grids]:
-    # print(x)
-    # print()
-
     sqs = set()
-    seen = set()
+
     for i in range(len(grid)):
         for j in range(len(grid[0])):
             if grid[i][j] == ".":
                 continue
-
-            # starting point (maybe)
-            if (i, j) in seen:
-                continue
-
-            seen.add((i, j))
-            # print("Staring at", i, j)
 
             for i_idx in range(i, len(grid)):
                 for j_idx in range(j, len(grid[0])):

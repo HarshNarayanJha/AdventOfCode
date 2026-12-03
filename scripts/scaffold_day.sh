@@ -17,6 +17,9 @@ echo "Languages selected are Python, C++, and Rust"
 cd $year
 
 for lang in "python" "cpp" "rust"; do
+    if [ ! -d "$lang" ]; then
+        continue
+    fi
     cd $lang
     if [ "$lang" = "python" ]; then
         if [ ! -f "day$day.py" ]; then
@@ -39,4 +42,10 @@ done
 if [ ! -f "data/input$day.txt" ]; then
     echo "Creating input file!"
     touch "data/input$day.txt"
+fi
+
+if [ ! -f "writeups/day$day.md" ]; then
+    echo "Creating writeup file!"
+    cp "writeups/_template.md" "writeups/day$day.md"
+    sed -i "s/Day NN/Day ${day}/" "writeups/day$day.md"
 fi
