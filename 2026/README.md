@@ -51,6 +51,16 @@ day 5: uv run 2026/python/day05.py (27 runs)
                   mean     ±       σ          min     …     max
   Wall Time     96.5 ms  ±     2.6 ms      93.4 ms  …   104.5 ms
   Memory        37.4 MiB ±     0.6 MiB     36.3 MiB …    38.3 MiB
+
+day 6: uv run 2026/python/day06.py (12 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    248.2 ms  ±     7.9 ms     228.3 ms  …   259.3 ms
+  Memory        40.1 MiB ±     0.2 MiB     39.6 MiB …    40.5 MiB
+
+day 7: uv run --with "z3-solver" 2026/python/day07.py (10 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    377.8 ms  ±     4.4 ms     369.7 ms  …   385.3 ms
+  Memory        68.2 MiB ±     0.1 MiB     68.0 MiB …    68.4 MiB
 ```
 
 </details>
