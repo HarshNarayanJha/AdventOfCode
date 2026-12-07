@@ -1,37 +1,36 @@
+# /// script
+# requires-python = ">=3.14"
+# dependencies = [
+#     "z3-solver>=5.5.0.0",
+# ]
+# ///
 from collections import defaultdict, deque
 
 from z3 import FreshReal, Solver
 
 
-def parse_coords(lines: list[str], target: str | None = None) -> dict[str, tuple[int, int]]:
+def part1() -> tuple[int, int]:
+    with open("2026/data/input07.txt", "r") as fp:
+        data = fp.read().splitlines()
+
     coords = {}
     instructions = {}
 
-    for line in lines:
-        line = line.strip()
-        if not line:
-            continue
-        if "is at" in line:
-            code, crd = line.split(" is at ")
-            cx, cy = crd.split(",")
-            instructions[code] = (int(cx), int(cy))
-        elif "from" in line:
-            left, code2 = line.split(" from ")
-            code1, crd = left.split(" is ")
-            dx, dy = crd.split(",")
-            dx = int(dx)
-            dy = int(dy)
-            instructions[code1] = ((dx, dy), code2)
-        elif "between" in line:
-            code1, right = line.split(" is between ")
-            code2, code3 = right.split(" and ")
-            instructions[code1] = (code2, code3)
-        else:
-            raise ValueError("Unknown")
+    for line in data:
+        match line.strip().split():
+            case [name, _, _, coord]:
+                x, y = map(int, coord.split(","))
+                instructions[name] = (int(x), int(y))
+            case [name, _, coord, _, base]:
+                dx, dy = map(int, coord.split(","))
+                instructions[name] = ((dx, dy), base)
+            case [name, _, _, first, _, second]:
+                instructions[name] = (first, second)
+            case _:
+                if line.strip():
+                    raise ValueError("Unknown")
 
-    # print(instructions)
-
-    q = deque([target])
+    q = deque(["SHOVEL"])
     while q:
         cd = q.popleft()
         nxt = instructions[cd]
@@ -67,14 +66,6 @@ def parse_coords(lines: list[str], target: str | None = None) -> dict[str, tuple
         if cd not in coords:
             q.append(cd)
 
-    return coords
-
-
-def part1() -> tuple[int, int]:
-    with open("2026/data/input07.txt", "r") as fp:
-        data = fp.read().splitlines()
-
-    coords = parse_coords(data, "SHOVEL")
     return coords.get("SHOVEL")
 
 
@@ -103,7 +94,7 @@ def part2() -> tuple[int, int]:
 
     solver.check()
     model = solver.model()
-    return tuple(model[coord] for coord in ps[name])
+    return tuple(model[coord] for coord in ps["X"])
 
 
 print(part1())
