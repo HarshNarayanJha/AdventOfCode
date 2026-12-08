@@ -2,9 +2,9 @@
 
 My Solutions for the Advent Of Code arranged yearwise in all possible languages.
 
-Total Stars Collected: 123 ⭐
+Total Stars Collected: 125 ⭐
 
-### 2026 (⭐ 14)
+### 2026 (⭐ 16)
 
 - Languages: Python
 - [Source Code](2026/)
@@ -13,6 +13,7 @@ Total Stars Collected: 123 ⭐
 
 | Day | Part 1   |   Part 2 | Stats |
 | --- | -------- | -------: | ----: |
+| 8   | 00:08:29 | 00:26:53 |  ⭐⭐ |
 | 7   | 00:34:03 | 01:35:28 |  ⭐⭐ |
 | 6   | 00:40:47 | 01:37:50 |  ⭐⭐ |
 | 5   | 00:45:12 | 01:02:14 |  ⭐⭐ |
