@@ -76,6 +76,11 @@ day 10: uv run 2026/python/day10.py (10 runs)
                 mean     ±       σ          min     …     max
   Wall Time    1.391 s   ±   0.127 s      1.170 s   …   1.568 s
   Memory        98.0 MiB ±     0.2 MiB     97.7 MiB …    98.1 MiB
+
+day 11: uv run 2026/python/day11.py (13 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    241.1 ms  ±    13.2 ms     221.9 ms  …   260.1 ms
+  Memory        64.8 MiB ±     0.1 MiB     64.6 MiB …    65.1 MiB
 ```
 
 </details>
