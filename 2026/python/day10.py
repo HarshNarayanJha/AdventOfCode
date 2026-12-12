@@ -158,7 +158,7 @@ def min_instructions_together(grid: list[list[str]]) -> int:
                 ),
             )
     else:
-        raise ValueError("NO One FOund Sheleter", heuristic, code)
+        raise ValueError("NO One FOund Sheleter", code)
 
     return shortest
 
